@@ -1,4 +1,5 @@
 # Antigravity Quick Quota
+<img width="1032" height="338" alt="image" src="https://github.com/user-attachments/assets/231f23b3-9b0e-4256-a3d1-12763e867c8c" />
 
 > **1-Key Shortcut to Check Your Google Antigravity Model Quota Instantly (Windows)**  
 > Google Antigravity에서 **`F9`** 키 한 번으로 모델 할당량 팝업을 바로 띄워주는 초경량 유틸리티입니다.
